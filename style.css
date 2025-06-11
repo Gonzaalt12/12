@@ -1,0 +1,43 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #fdf6e3;
+    color: #333333;
+}
+h1, h2, h3 {
+    font-family: 'Cinzel', serif;
+}
+.chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 350px;
+    max-height: 450px;
+}
+@media (min-width: 768px) {
+    .chart-container {
+        height: 400px;
+    }
+}
+.content-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    will-change: opacity, transform;
+}
+.content-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.byzantine-gold { color: #b59410; }
+.byzantine-purple { color: #4e2a84; }
+.btn-gold {
+    background-color: #b59410;
+    color: #ffffff;
+    transition: background-color 0.3s, transform 0.2s;
+}
+.btn-gold:hover {
+    background-color: #a0820e;
+    transform: translateY(-2px);
+}
