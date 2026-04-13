@@ -1,0 +1,10 @@
+{
+  "name": "helpdesk-demo-v1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo helpdesk con seed y smoke tests",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/smoke.test.js"
+  }
+}
